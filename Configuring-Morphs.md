@@ -28,7 +28,7 @@ For example, if you want to make wolf morph more OP by making him twice maximum 
 {
     "Wolf": {
         "abilities": ["prevent_fall"],
-        "action" "small_fireball",
+        "action": "small_fireball",
         "health": 40,
         "speed": 0.15
     }
@@ -40,3 +40,42 @@ Or `minecraft:wolf` instead of `Wolf`, if you're using 1.11.2 build of Metamorph
 ## Ability, attack and action list
 
 This section lists all possible abilities, attacks and actions available in Metamorph by default. Other mods might add new abilities, attacks and/or actions, but here are only list of actions available by default.
+
+### Abilities
+
+Abilities are special actions that apply something on a player on every tick (in update loop).
+
+- `climb` – allows players to climb like a spider. This ability also prevents fall damage.
+- `fire_proof` - make players invincible to fire damage.
+- `fly` – allows players to fly in survival.
+- `glide` – makes players fly slowly toward the ground. Also prevents fall damage while gliding. If you sneak, you'll fall as usual.
+- `hungerless` - makes player immune to hunger potion effect.
+- `jumping` – makes player hopping.
+- `night_vision` – makes player see in the night.
+- `prevent_fall` – prevents fall damage.
+- `snow_walk` – generates snow under players' feet. Just like a snow man.
+- `sun_allergy` – inflicts damage when morphed player is in day light.
+- `swim` – makes player very mobile in the water. Also inflicts damage on player when he's on air.
+- `water_allergy` – inflicts damage when morphed player steps into water.
+- `water_breath` – makes player stay in the water forever.
+
+### Actions
+
+Actions are some abilities that are getting triggered when a player presses the action key (`V` by default).
+
+- `explode` – makes an explosion like creeper. Also kills player.
+- `fireball` – shoots exploding fireball.
+- `fire_breath` – shoots ender dragon fireball.
+- `jump` – jumps 3 blocks high in the air.
+- `potions` – throws a random negative potion.
+- `small_fireball` – shoots a small fireball.
+- `snowball` – shoots a snowball.
+- `teleport` – teleports player at the block at which he looks.
+
+### Attacks
+
+Attacks are like actions but they're applied on an entity which player attacks.
+
+- `poison` – applies poison potion effect on the attacked target.
+- `wither` – applies wither potion effect on the attacked target.
+- `knockback` – throws the target in the air when player attacks.
