@@ -33,4 +33,4 @@ Unfortunately, this will only work in 1.10.2 and 1.9.4 builds of the game. For t
 
 Basically look up the morph names in creative morph menu, they're always will be true for the Minecraft version you're using.
 
-Blacklist will remove those morphs from the creative morph menu, and won't allow those morphs to be dropped from mobs. Unfortunately, you can't blacklist only one variant of a morph. For example, you can't blacklist stray or wither skeleton without blacklisting skeleton, since both of them are variants of the skeleton mob.
+Blacklist will remove those morphs from the creative morph menu, and won't allow those morphs to be dropped from mobs. Unfortunately, you can't blacklist only one variant of a morph. For example, you can't blacklist stray or wither skeleton without blacklisting skeleton, since both of them are variants of the skeleton mob (in 1.11.2 you can, since strays, wither skeletons and regular skeletons are separate mobs since 1.11.2).
