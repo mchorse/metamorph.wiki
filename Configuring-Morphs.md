@@ -4,7 +4,7 @@ This page describes how to modify/configure available properties of Metamorph mo
 
 There are few properties that are available for configuration:
 
-- Abilities (`abilities`, array) – allows to specify the abilities given morph will be able to use. You can list here few abilities from abilities list.
+- Abilities (`abilities`, string array) – allows to specify the abilities given morph will be able to use. You can list here few abilities from abilities list.
 - Attack (`attack`, string) – allows to specify an attack this morph will have. You can specify only one attack.
 - Action (`action`, string) – allows to specify an action this morph will have. You can specify only one action. 
 - Health (`health`, number, by default is `20`) – allows to specify the player's maximum health while morphed into this morph.
@@ -22,7 +22,12 @@ To configure a morph, you'll need to add an entry of morph configuration in the 
 
 To add a morph configuration, you'll need first to look up morph name (Blacklisting Morphs page covers that up), insert the morph name as a key into map, and specify any properties you want to modify. 
 
-For example, if you want to make wolf morph more OP by making him twice maximum health of player, fast as ocelot, be able to negate any fall damage and be able to shoot fireballs, you'll need to add this:
+For example, if you want to make:
+
+* Wolf morph more OP by making him twice maximum health of player, fast as ocelot, be able to negate any fall damage and be able to shoot fireballs
+* Bat morph less OP but with some balancing in health, making it able to glide, hunger-less and be able to explode like Creeper and immune to hostile mobs targeting
+
+You'll need to add this to your `morphs.json` file:
 
 ```json
 {
@@ -31,11 +36,17 @@ For example, if you want to make wolf morph more OP by making him twice maximum 
         "action": "small_fireball",
         "health": 40,
         "speed": 0.15
+    },
+    "Bat": {
+        "abilities": ["glide", "hungerless"],
+        "action": "explode",
+        "health": 20,
+        "hostile": true
     }
 }
 ```
 
-Or `minecraft:wolf` instead of `Wolf`, if you're using 1.11.2 build of Metamorph. 
+Or `minecraft:wolf` instead of `Wolf`, and `minecraft:bat` instead of `Bat`, if you're using 1.11.2 build of Metamorph. 
 
 ## Ability, attack and action list
 
