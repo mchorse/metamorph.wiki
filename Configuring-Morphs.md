@@ -46,7 +46,9 @@ You'll need to add this to your `morphs.json` file:
 }
 ```
 
-Or `minecraft:wolf` instead of `Wolf`, and `minecraft:bat` instead of `Bat`, if you're using 1.11.2 build of Metamorph. 
+Or `minecraft:wolf` instead of `Wolf`, and `minecraft:bat` instead of `Bat`, if you're using 1.11.2 build of Metamorph.
+
+If your Minecraft is running, and you modified and saved `morphs.json` file, then you need to reload the morph configuration. Simply type in a command `/metamorph reload morphs`.
 
 ## Ability, attack and action list
 
