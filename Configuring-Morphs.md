@@ -1,5 +1,7 @@
 This page describes how to modify/configure available properties of Metamorph morphs.
 
+**IMPORTANT**: when editing JSON, PLEASE, make sure to check whether modified file has a valid JSON code using a JSON linter, such as [this](https://jsonlint.com). This will save both mine and your **time**.
+
 ## Basics
 
 There are few properties that are available for configuration:
