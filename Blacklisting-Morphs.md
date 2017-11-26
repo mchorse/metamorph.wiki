@@ -1,5 +1,7 @@
 This page covers everything you need to know about blacklisting morphs.
 
+**IMPORTANT**: when editing JSON, PLEASE, make sure to check whether modified file has a valid JSON code using a JSON linter, such as [this](https://jsonlint.com). This will save both mine and your **time**.
+
 ## Basics
 
 To blacklist a morph, you'll need to add it a file named `blacklist.json`, which is located in Metamorph's config folder (i.e. `.minecraft/config/metamorph`). `blacklist.json` suppose to contain a JSON string array as the root element. By default, after the first launch, it's empty:
