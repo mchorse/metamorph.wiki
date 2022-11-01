@@ -13,6 +13,7 @@ There are few properties that are available for configuration:
 - Speed (`speed`, number, by default is `0.1`) – allows to specify the player's speed while morphed into this morph. This option also affects FOV, unfortunately.
 - Hostility (`hostile`, boolean, by default is `false`) – allows to specify whether hostile mobs will attack the player. If player attacks a hostile mob, they will fight back.
 - First-person hand rendering (`hands`, boolean, by default `false`) – allows to specify whether to render hands in first person. The algorithm isn't optimal for finding hands, so this gives you ability to control whether you want to see hands.
+- Mob updating (calling `Entity.onUpdate()`, `updates`, default `true`) – allows to disable mob updating in case mob's logic does something fishy (steals items from player's inventory, breaks blocks around it). Possible side effect is it will break mob animations due to mob's animations being programmed into AI or mob's update loop.
 
 By default, vanilla morphs have some default morph configuration in the mod. [Here](https://github.com/mchorse/metamorph/blob/master/src/main/resources/assets/metamorph/morphs.json) is the default morph configuration. Those values might change in the future.
 
